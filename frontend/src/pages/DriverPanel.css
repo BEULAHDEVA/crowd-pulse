@@ -1,0 +1,366 @@
+/* =============================================
+   Driver Panel Styles
+   ============================================= */
+
+.driver-page {
+  padding: var(--space-xl);
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.driver-header {
+  margin-bottom: var(--space-xl);
+}
+
+.driver-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.75rem;
+  margin: 0 0 8px;
+}
+
+.header-icon-info {
+  color: var(--color-info);
+}
+
+.driver-header p {
+  font-size: 0.9rem;
+}
+
+/* Status Bar */
+.driver-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-lg) var(--space-xl);
+  margin-bottom: var(--space-xl);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.driver-profile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.driver-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.driver-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  display: block;
+}
+
+.driver-vehicle {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+}
+
+.driver-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.status-toggle {
+  display: flex;
+  gap: 4px;
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-md);
+  padding: 4px;
+}
+
+.toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-family: var(--font-family);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.toggle-btn.active-online {
+  background: rgba(0, 214, 143, 0.15);
+  color: var(--color-success);
+}
+
+.toggle-btn.active-offline {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+/* Grid */
+.driver-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+/* Vehicle Stats */
+.vehicle-stats {
+  padding: var(--space-lg);
+}
+
+.vehicle-stats h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 var(--space-lg);
+  font-size: 1rem;
+}
+
+.vehicle-stat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.v-stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-secondary);
+}
+
+.v-stat-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.v-stat-value {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.v-stat-label {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.fuel-bar-lg {
+  width: 80px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+}
+
+.fuel-fill-lg {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.5s ease;
+}
+
+.equipment-list h4 {
+  font-size: 0.85rem;
+  margin: 0 0 var(--space-sm);
+  color: var(--color-text-secondary);
+}
+
+.equipment-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.equipment-tag {
+  font-size: 0.72rem;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(99, 102, 241, 0.1);
+  color: var(--color-text-accent);
+  font-weight: 500;
+}
+
+/* Active Request */
+.active-request {
+  padding: var(--space-lg);
+  grid-column: 1 / -1;
+  border-color: rgba(255, 59, 92, 0.3) !important;
+}
+
+.active-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-lg);
+}
+
+.active-header h3 {
+  flex: 1;
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.pulse-danger {
+  color: var(--color-danger);
+  animation: pulse-glow 1.5s ease-in-out infinite;
+}
+
+.active-type {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--space-md);
+}
+
+.active-emoji {
+  font-size: 2rem;
+}
+
+.active-type-name {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.active-id {
+  font-size: 0.75rem;
+  color: var(--color-text-accent);
+  font-family: var(--font-mono);
+}
+
+.active-desc {
+  font-size: 0.85rem;
+  margin-bottom: var(--space-md);
+  line-height: 1.5;
+}
+
+.active-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.active-ai {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  background: rgba(99, 102, 241, 0.05);
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  color: var(--color-text-accent);
+  margin-bottom: var(--space-lg);
+  border: 1px solid rgba(99, 102, 241, 0.1);
+}
+
+.active-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+/* Pending Requests */
+.pending-requests {
+  padding: var(--space-lg);
+}
+
+.pending-requests h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 var(--space-md);
+  font-size: 1rem;
+}
+
+.request-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.request-card {
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+}
+
+.request-card-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.request-emoji {
+  font-size: 1.2rem;
+}
+
+.request-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.request-type {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.request-address {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.request-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.request-actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .driver-grid {
+    grid-template-columns: 1fr;
+  }
+  .driver-status-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .driver-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+  .driver-controls .select-field {
+    width: 100% !important;
+  }
+}

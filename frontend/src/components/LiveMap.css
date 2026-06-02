@@ -1,0 +1,111 @@
+/* LiveMap Styles */
+
+.crowdpulse-map {
+  border-radius: var(--radius-md);
+}
+
+.custom-marker {
+  background: none !important;
+  border: none !important;
+}
+
+.marker-pin {
+  width: 36px;
+  height: 36px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.marker-pin span {
+  transform: rotate(45deg);
+  font-size: 16px;
+}
+
+/* Popup Styles */
+.map-popup {
+  min-width: 180px;
+  font-family: var(--font-family);
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.popup-header strong {
+  font-size: 0.85rem;
+  color: var(--color-text-primary);
+}
+
+.popup-icon {
+  font-size: 1.1rem;
+}
+
+.popup-severity {
+  font-size: 0.65rem;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-left: auto;
+}
+.popup-severity.critical {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+.popup-severity.high {
+  background: rgba(255, 176, 32, 0.1);
+  color: var(--color-warning);
+}
+.popup-severity.available {
+  background: rgba(0, 214, 143, 0.1);
+  color: var(--color-success);
+}
+.popup-severity.en-route {
+  background: rgba(255, 176, 32, 0.1);
+  color: var(--color-warning);
+}
+
+.popup-type {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+}
+
+.popup-desc {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+
+.popup-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.72rem;
+  color: var(--color-text-secondary);
+  border-top: 1px solid var(--color-border);
+  padding-top: 6px;
+  margin-top: 6px;
+}
+
+.popup-specialties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.popup-tag {
+  font-size: 0.65rem;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: rgba(99, 102, 241, 0.12);
+  color: var(--color-text-accent);
+}
