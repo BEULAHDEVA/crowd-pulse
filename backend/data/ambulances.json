@@ -1,0 +1,5 @@
+[
+  {"id": "amb_1", "status": "available", "lat": 12.9716, "lng": 77.5946, "current_task": null, "type": "ambulance"},
+  {"id": "amb_2", "status": "available", "lat": 12.9100, "lng": 77.6000, "current_task": null, "type": "ambulance"},
+  {"id": "fire_1", "status": "available", "lat": 12.9900, "lng": 77.5500, "current_task": null, "type": "firetruck"}
+]

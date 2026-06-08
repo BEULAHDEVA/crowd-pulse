@@ -1,0 +1,5 @@
+[
+  {"id": "hosp_1", "name": "City Core Hospital", "beds": 12, "lat": 12.9750, "lng": 77.6000},
+  {"id": "hosp_2", "name": "Apollo East", "beds": 5, "lat": 12.9800, "lng": 77.5900},
+  {"id": "hosp_3", "name": "Fortis North", "beds": 0, "lat": 12.9500, "lng": 77.5000}
+]
